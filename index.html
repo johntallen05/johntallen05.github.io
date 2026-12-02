@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="The Gaming Hub: the top 5 games in six genres, with trailers, critic reviews, beginner guides, and verdicts.">
+  <meta name="author" content="Johnny Allen">
+  <title>The Gaming Hub</title>
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <!-- Font Awesome icons -->
+  <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Theme CSS (Start Bootstrap Agency, includes Bootstrap) -->
+  <link href="css/styles.css" rel="stylesheet">
+  <!-- My overrides -->
+  <link href="css/custom.css" rel="stylesheet">
+</head>
+<body id="page-top">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#page-top">THE GAMING <span>HUB</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        Menu <i class="fas fa-bars ms-1"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#genres">Genres</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Top 5s</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quiz">Quiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="creator.html">Creator</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead-subheading">Find your next obsession</div>
+      <div class="masthead-heading text-uppercase">The Gaming Hub</div>
+      <a class="btn btn-primary btn-xl text-uppercase me-sm-2 mb-2" href="#portfolio">Browse the Top 5s</a>
+      <a class="btn btn-outline-hub btn-xl text-uppercase mb-2" href="app.html">Take the Quiz</a>
+      <div class="masthead-stats">
+        <strong>6</strong> genres &nbsp;/&nbsp; <strong>30</strong> games &nbsp;/&nbsp; <strong>90</strong> critic reviews
+      </div>
+    </div>
+  </header>
+
+  <!-- Genres -->
+  <section class="page-section" id="genres">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-heading text-uppercase">Genres</h2>
+        <h3 class="section-subheading text-muted">Pick a lane. Each genre has a ranked top 5.</h3>
+      </div>
+      <div class="row g-4 justify-content-center" id="genreCards"></div>
+    </div>
+  </section>
+
+  <!-- Top 10 grid -->
+  <section class="page-section alt" id="portfolio">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-heading text-uppercase">The Top 5s</h2>
+        <h3 class="section-subheading text-muted">Click any game for its trailer, critic reviews, beginner&rsquo;s guide, and verdict.</h3>
+      </div>
+      <div class="genre-filter text-center mb-4" id="genreFilter"></div>
+      <h3 class="text-center text-white h5 mb-4" id="genreTitle"></h3>
+      <div class="row g-4" id="gameGrid"></div>
+    </div>
+  </section>
+
+  <!-- Quiz call-to-action -->
+  <section class="page-section" id="quiz">
+    <div class="container">
+      <div class="quiz-cta text-center">
+        <h2 class="section-heading text-uppercase">Not sure what to play?</h2>
+        <p class="lead text-muted mb-4">Answer a few quick questions and the Game Matchmaker will pick games that fit how you like to play.</p>
+        <a class="btn btn-primary btn-xl text-uppercase" href="app.html">Start the Quiz</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer py-4">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-4 text-lg-start">&copy; 2026 Johnny Allen</div>
+        <div class="col-lg-4 my-3 my-lg-0">
+          <a href="creator.html">About the creator</a> &nbsp;&middot;&nbsp; <a href="app.html">Game Matchmaker</a>
+        </div>
+        <div class="col-lg-4 text-lg-end"><a href="#page-top">Back to top</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- One shared game modal, filled in by js/hub.js -->
+  <div class="portfolio-modal modal fade" id="gameModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+      <div class="modal-content">
+        <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close"></div>
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-10">
+              <div class="modal-body text-start">
+                <div class="d-flex justify-content-between align-items-start gap-3">
+                  <div>
+                    <h2 class="text-uppercase mb-1" id="mTitle"></h2>
+                    <p class="item-intro mb-3" id="mMeta"></p>
+                  </div>
+                  <div class="score-ring" title="Metascore"><span id="mScore"></span><small>META</small></div>
+                </div>
+                <div class="ratio ratio-16x9 mb-4"><iframe id="mVideo" title="Game trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                <div class="row g-4 mb-4">
+                  <div class="col-lg-7">
+                    <h3 class="modal-label">Summary</h3>
+                    <p id="mSummary" class="mb-0"></p>
+                  </div>
+                  <div class="col-lg-5">
+                    <h3 class="modal-label">Quick facts</h3>
+                    <div class="facts" id="mFacts"></div>
+                  </div>
+                </div>
+                <h3 class="modal-label">What the critics say</h3>
+                <div class="row g-3 mb-4" id="mReviews"></div>
+                <div class="row g-4 mb-4">
+                  <div class="col-lg-7">
+                    <h3 class="modal-label">Beginner&rsquo;s guide</h3>
+                    <ol class="tips mb-0" id="mTips"></ol>
+                  </div>
+                  <div class="col-lg-5">
+                    <div class="verdict h-100"><div class="label">THE VERDICT</div><div id="mVerdict"></div></div>
+                  </div>
+                </div>
+                <p class="small text-muted mb-4">Scores and quotes from published reviews collected on <a id="mMetacritic" href="https://www.metacritic.com" target="_blank" rel="noopener">Metacritic</a>.</p>
+                <div class="text-center"><button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button"><i class="fas fa-xmark me-1"></i> Close</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap core JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Theme JS -->
+  <script src="js/scripts.js"></script>
+  <!-- Hub data + rendering -->
+  <script src="js/games.js"></script>
+  <script src="js/hub.js"></script>
+</body>
+</html>

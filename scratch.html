@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaming | Johnny Allen</title>
+  <!-- shared styles (my own stylesheet, written from scratch) -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Tableau embedding library, needed for the live chart below -->
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+  <!-- nav stays at the top of the window -->
+  <div id="navbar">
+    <ul>
+      <li><a class="site-name" href="index.html">The Gaming Hub</a></li>
+      <li><a href="scratch.html">Gaming</a></li>
+      <li><a href="pages/favorites.html">Favorite Games</a></li>
+      <li><a href="app.html">Game Matchmaker</a></li>
+      <li><a href="creator.html">Résumé</a></li>
+    </ul>
+  </div>
+
+  <div id="header">
+    <div id="banner">
+      <h1>Gaming</h1>
+      <p class="subtitle">
+        What I play, what I play it on, and a few things I've learned.<br>
+        Xbox only.
+      </p>
+    </div>
+    <div id="label">Since 2015</div>
+  </div>
+
+  <div id="content">
+    <img class="float-right" src="images/controller.svg" alt="Illustration of an Xbox controller" width="260" height="156">
+
+    <h2>Contents</h2>
+    <ul>
+      <li><a href="#why">Why I play</a></li>
+      <li><a href="#setup">My setup</a></li>
+      <li><a href="#advice">Advice for new players</a></li>
+      <li><a href="#trailer">A trailer worth watching</a></li>
+      <li><a href="#data">Video game sales data</a></li>
+    </ul>
+
+    <h2 id="why">Why I play</h2>
+    <p>
+      Mostly to unwind. After a long day of classes it's nice to play
+      something with a few friends over party chat. Shooters are my
+      favorite, especially <span class="highlight">Destiny 2</span>, but I'll
+      play almost anything with a good
+      <span style="font-style: italic; color: #f2f2f2;">campaign</span>.
+    </p>
+
+    <div class="clear"></div>
+
+    <h2 id="setup">My setup</h2>
+    <ul>
+      <li>Console: Xbox Series X</li>
+      <li>Controller: Xbox Wireless Controller (Carbon Black)</li>
+      <li>Headset: <span class="strike">built-in TV speakers</span> Xbox Wireless Headset</li>
+      <li>Subscription: Game Pass Ultimate</li>
+    </ul>
+
+    <h2 id="advice">Advice for new players</h2>
+    <ol>
+      <li>Start on normal difficulty and adjust from there.</li>
+      <li>Try games on Game Pass before buying them. Good ones to start with:
+        <ul>
+          <li>Destiny 2 (free to play, best with a fireteam)</li>
+          <li>Sea of Thieves (best with friends)</li>
+          <li>Halo: The Master Chief Collection (the classics)</li>
+        </ul>
+      </li>
+      <li>Take a break every hour or so.</li>
+      <li>Play with people you actually know.</li>
+    </ol>
+
+    <div class="note">
+      Not sure what to play next? Try the
+      <a href="app.html">Game Matchmaker</a>, or browse the top 10s on
+      <a href="index.html">The Gaming Hub</a>.
+    </div>
+
+    <h2 id="trailer">A trailer worth watching</h2>
+    <p>The launch trailer for Destiny 2, my favorite game and the one I've put the most hours into.</p>
+    <div class="video">
+      <iframe width="680" height="383"
+        src="https://www.youtube.com/embed/hdWkpbPTpmE"
+        title="Destiny 2 Official Launch Trailer"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+
+    <h2 id="data">Video game sales data</h2>
+    <p>
+      An interactive Tableau dashboard of the best-selling video games.
+      Hover over and click the chart to explore it.
+    </p>
+    <div class="tableau">
+      <tableau-viz id="tableauViz"
+        src="https://public.tableau.com/views/VideoGameSalesIronViz2023/HOME"
+        width="680" height="700" hide-tabs toolbar="bottom">
+      </tableau-viz>
+      <p class="caption">Dashboard: "Video Game Sales #IronViz 2023" on Tableau Public.</p>
+    </div>
+
+    <h3>Elsewhere</h3>
+    <p>
+      See <a href="pages/favorites.html" title="My favorite Xbox games">my favorite games</a>,
+      or check what's coming to Game Pass on
+      <a href="https://www.xbox.com" target="_blank" title="Opens xbox.com in a new tab">xbox.com</a>.
+    </p>
+  </div>
+
+  <div id="footer">
+    <p><a href="#">Back to top</a> &nbsp;&middot;&nbsp; <a href="index.html">Back to The Gaming Hub</a> &nbsp;&middot;&nbsp; Johnny Allen, 2026</p>
+  </div>
+</body>
+</html>
