@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gaming | Johnny Allen</title>
+  <title>Player Profile | The Gaming Hub</title>
   <!-- shared styles (my own stylesheet, written from scratch) -->
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
   <!-- Tableau embedding library, needed for the live chart below -->
   <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
 </head>
@@ -13,21 +15,26 @@
   <!-- nav stays at the top of the window -->
   <div id="navbar">
     <ul>
-      <li><a class="site-name" href="index.html">The Gaming Hub</a></li>
-      <li><a href="scratch.html">Gaming</a></li>
-      <li><a href="pages/favorites.html">Favorite Games</a></li>
-      <li><a href="app.html">Game Matchmaker</a></li>
-      <li><a href="creator.html">Résumé</a></li>
+      <li><a class="site-name" href="index.html">THE GAMING <span>HUB</span></a></li>
+      <li><a href="index.html">Top 5s</a></li>
+      <li><a class="current" href="scratch.html">Player Profile</a></li>
+      <li><a href="pages/favorites.html">Favorites</a></li>
+      <li><a href="app.html">Matchmaker</a></li>
+      <li><a href="creator.html">Creator</a></li>
     </ul>
   </div>
 
   <div id="header">
     <div id="banner">
-      <h1>Gaming</h1>
+      <p class="eyebrow">Player profile</p>
+      <h1>Johnny Allen</h1>
       <p class="subtitle">
-        What I play, what I play it on, and a few things I've learned.<br>
-        Mostly on Xbox.
+        The person behind The Gaming Hub: what I play, what I play it on,<br>
+        and what I've learned along the way.
       </p>
+      <div class="stats">
+        Main game <strong>Destiny 2</strong> &nbsp;/&nbsp; Platform <strong>Xbox</strong> &nbsp;/&nbsp; Favorite genre <strong>Shooters</strong>
+      </div>
     </div>
     <div id="label">Since 2015</div>
   </div>
@@ -40,7 +47,7 @@
       <li><a href="#why">Why I play</a></li>
       <li><a href="#setup">My setup</a></li>
       <li><a href="#advice">Advice for new players</a></li>
-      <li><a href="#trailer">A trailer worth watching</a></li>
+      <li><a href="#trailer">Now playing</a></li>
       <li><a href="#data">Video game sales data</a></li>
     </ul>
 
@@ -50,7 +57,7 @@
       something with a few friends over party chat. Shooters are my
       favorite, especially <span class="highlight">Destiny 2</span>, but I'll
       play almost anything with a good
-      <span style="font-style: italic; color: #f2f2f2;">campaign</span>.
+      <span style="font-style: italic; color: #ffffff;">campaign</span>.
     </p>
 
     <div class="clear"></div>
@@ -78,15 +85,15 @@
     </ol>
 
     <div class="note">
-      Not sure what to play next? Try the
-      <a href="app.html">Game Matchmaker</a>, or browse the top 5s on
-      <a href="index.html">The Gaming Hub</a>.
+      Not sure what to play next? Take the
+      <a href="app.html">Game Matchmaker</a> quiz, or browse the top 5 games
+      in every genre on <a href="index.html">The Gaming Hub</a>.
     </div>
 
-    <h2 id="trailer">A trailer worth watching</h2>
+    <h2 id="trailer">Now playing</h2>
     <p>The launch trailer for Destiny 2, my favorite game and the one I've put the most hours into.</p>
     <div class="video">
-      <iframe width="680" height="383"
+      <iframe width="780" height="439"
         src="https://www.youtube.com/embed/hdWkpbPTpmE"
         title="Destiny 2 Official Launch Trailer"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -96,8 +103,8 @@
 
     <h3>Elsewhere</h3>
     <p>
-      See <a href="pages/favorites.html" title="My favorite Xbox games">my favorite games</a>,
-      or check what's coming to Game Pass on
+      See <a href="pages/favorites.html" title="My favorite games">my favorite games</a>,
+      read <a href="creator.html">about me</a>, or check what's coming to Game Pass on
       <a href="https://www.xbox.com" target="_blank" title="Opens xbox.com in a new tab">xbox.com</a>.
     </p>
   </div>
@@ -119,7 +126,7 @@
   </div>
 
   <div id="footer">
-    <p><a href="#">Back to top</a> &nbsp;&middot;&nbsp; <a href="index.html">Back to The Gaming Hub</a> &nbsp;&middot;&nbsp; Johnny Allen, 2026</p>
+    <p><a href="#">Back to top</a> &nbsp;&middot;&nbsp; <a href="index.html">The Gaming Hub</a> &nbsp;&middot;&nbsp; <a href="pages/favorites.html">My favorites</a> &nbsp;&middot;&nbsp; Johnny Allen, 2026</p>
   </div>
 </body>
 </html>
