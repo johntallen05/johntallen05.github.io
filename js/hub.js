@@ -61,6 +61,7 @@
     document.getElementById("mFacts").innerHTML =
       '<div><span>Studio</span>' + esc(game.studio) + '</div>' +
       '<div><span>Released</span>' + game.year + '</div>' +
+      '<div><span>Platforms</span>' + esc(game.platforms) + '</div>' +
       '<div><span>Modes</span>' + game.modes.map(esc).join(" &middot; ") + '</div>' +
       '<div><span>Metascore</span>' + game.metascore + ' / 100</div>';
     document.getElementById("mReviews").innerHTML = game.reviews.map(r =>

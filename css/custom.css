@@ -182,3 +182,13 @@ section.page-section h2.section-heading { color: #fff; }
 .footer { background: #05070c; border-top: 1px solid var(--hub-line); color: var(--hub-muted); }
 .footer a { color: var(--hub-cyan); text-decoration: none; }
 .footer a:hover { color: #fff; }
+
+/* Make sure the futuristic heading font beats the theme's more specific selectors */
+header.masthead .masthead-heading,
+section.page-section h2.section-heading,
+#mainNav .navbar-brand,
+.portfolio-modal .modal-content h2,
+.page-header h1,
+.timeline .timeline-heading h4:not(.subheading) {
+  font-family: "Orbitron", "Montserrat", sans-serif;
+}
