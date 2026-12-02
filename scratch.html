@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gaming | Johnny Allen</title>
   <!-- shared styles (my own stylesheet, written from scratch) -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <!-- Tableau embedding library, needed for the live chart below -->
   <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
 </head>
@@ -79,7 +79,7 @@
 
     <div class="note">
       Not sure what to play next? Try the
-      <a href="app.html">Game Matchmaker</a>, or browse the top 10s on
+      <a href="app.html">Game Matchmaker</a>, or browse the top 5s on
       <a href="index.html">The Gaming Hub</a>.
     </div>
 
@@ -94,25 +94,28 @@
         allowfullscreen></iframe>
     </div>
 
-    <h2 id="data">Video game sales data</h2>
-    <p>
-      An interactive Tableau dashboard of the best-selling video games.
-      Hover over and click the chart to explore it.
-    </p>
-    <div class="tableau">
-      <tableau-viz id="tableauViz"
-        src="https://public.tableau.com/views/VideoGameSalesIronViz2023/HOME"
-        width="680" height="700" hide-tabs toolbar="bottom">
-      </tableau-viz>
-      <p class="caption">Dashboard: "Video Game Sales #IronViz 2023" on Tableau Public.</p>
-    </div>
-
     <h3>Elsewhere</h3>
     <p>
       See <a href="pages/favorites.html" title="My favorite Xbox games">my favorite games</a>,
       or check what's coming to Game Pass on
       <a href="https://www.xbox.com" target="_blank" title="Opens xbox.com in a new tab">xbox.com</a>.
     </p>
+  </div>
+
+  <!-- Wide panel for the Tableau dashboard (it is built at 1600 x 900, so it is scaled to fit) -->
+  <div id="dashboard">
+    <h2 id="data">Video game sales data</h2>
+    <p>
+      An interactive Tableau dashboard of the best-selling video games.
+      Click the buttons and hover over the charts to explore it.
+    </p>
+    <div class="tableau-frame">
+      <tableau-viz id="tableauViz"
+        src="https://public.tableau.com/views/VideoGameSalesIronViz2023/HOME"
+        width="1600" height="900" hide-tabs toolbar="hidden">
+      </tableau-viz>
+    </div>
+    <p class="caption">Dashboard: "Video Game Sales #IronViz 2023" on Tableau Public.</p>
   </div>
 
   <div id="footer">

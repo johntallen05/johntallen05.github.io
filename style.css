@@ -197,3 +197,26 @@ ol ul {
   margin-top: 6px;
   list-style-type: circle;
 }
+
+/* Wide panel for the Tableau dashboard */
+#dashboard {
+  width: 1000px;
+  margin: 0 auto 24px auto;
+  padding: 10px 40px 30px 40px;
+  background-color: #1a1c1f;
+  border: 1px solid #2a2d32;
+}
+.tableau-frame {
+  position: relative;
+  width: 1000px;
+  height: 563px;       /* 900 x 0.625 */
+  overflow: hidden;
+  border: 1px solid #33363b;
+}
+.tableau-frame tableau-viz {
+  display: block;
+  width: 1600px;
+  height: 900px;
+  transform: scale(0.625);  /* 1600 x 0.625 = 1000px wide */
+  transform-origin: top left;
+}
