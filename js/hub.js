@@ -68,11 +68,11 @@
       '<div class="col-md-4"><div class="review-card">' +
         '<div class="d-flex justify-content-between align-items-center mb-2"><strong>' + esc(r.outlet) + '</strong><span class="review-score">' + r.score + '</span></div>' +
         '<p>&ldquo;' + esc(r.quote) + '&rdquo;</p>' +
-        '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">Read the full review <i class="fas fa-arrow-up-right-from-square ms-1"></i></a>' +
+        '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + (r.direct ? 'Read the full review' : 'See it on Metacritic') + ' <i class="fas fa-arrow-up-right-from-square ms-1"></i></a>' +
       '</div></div>').join("");
     document.getElementById("mTips").innerHTML = game.tips.map(t => "<li>" + esc(t) + "</li>").join("");
     document.getElementById("mVerdict").textContent = game.verdict;
-    document.getElementById("mMetacritic").href = "https://www.metacritic.com/search/" + encodeURIComponent(game.title) + "/";
+    document.getElementById("mMetacritic").href = game.mc;
     video.src = "https://www.youtube.com/embed/" + game.yt;
   });
   modal.addEventListener("hidden.bs.modal", () => { video.src = ""; });

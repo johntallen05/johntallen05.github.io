@@ -65,21 +65,25 @@ const GAMES = [
     "outlet": "IGN",
     "score": 96,
     "quote": "Mastering Fortnite Battle Royale’s many systems is worth every second of investment.",
-    "url": "http://www.ign.com/articles/2018/03/27/fortnite-battle-royale-review"
+    "url": "https://www.ign.com/articles/2018/03/27/fortnite-battle-royale-review",
+    "direct": true
    },
    {
     "outlet": "GamesRadar+",
     "score": 80,
     "quote": "…it's continued to adapt and fight for its spot at the top…",
-    "url": "https://www.gamesradar.com/fortnite-review/"
+    "url": "https://www.gamesradar.com/fortnite-review/",
+    "direct": true
    },
    {
     "outlet": "COGconnected",
     "score": 85,
     "quote": "…I can’t recommend Fortnite enough.",
-    "url": "http://cogconnected.com/review/fortnite-review/"
+    "url": "https://cogconnected.com/review/fortnite-review/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/fortnite/critic-reviews/"
  },
  {
   "genre": "shooter",
@@ -106,21 +110,25 @@ const GAMES = [
     "outlet": "IGN",
     "score": 90,
     "quote": "Apex Legends is squad-based battle royale done right…",
-    "url": "https://www.ign.com/articles/2019/02/12/apex-legends-review"
+    "url": "https://www.ign.com/articles/2019/02/12/apex-legends-review",
+    "direct": true
    },
    {
     "outlet": "GamesRadar+",
     "score": 100,
     "quote": "…one of the best free-to-play games ever.",
-    "url": "https://www.gamesradar.com/apex-legends-review/"
+    "url": "https://www.gamesradar.com/apex-legends-review/",
+    "direct": true
    },
    {
     "outlet": "GameSpot",
     "score": 90,
     "quote": "…gets at all the best parts of battle royale…",
-    "url": "https://www.gamespot.com/reviews/apex-legends-review-battle-royale-the-way-it-shoul/1900-6417083/"
+    "url": "https://www.gamespot.com/reviews/apex-legends-review-battle-royale-the-way-it-shoul/1900-6417083/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/apex-legends/critic-reviews/"
  },
  {
   "genre": "shooter",
@@ -147,22 +155,26 @@ const GAMES = [
     "outlet": "VG247",
     "score": 100,
     "quote": "…the most confident Call of Duty has been in years…",
-    "url": "https://www.vg247.com/call-of-duty-black-ops-6-review"
+    "url": "https://www.vg247.com/call-of-duty-black-ops-6-review",
+    "direct": true
    },
    {
     "outlet": "NME",
     "score": 100,
     "quote": "Call Of Duty: Black Ops 6 refreshes the franchise with a feature-stuffed blockbuster.",
-    "url": "https://www.nme.com/reviews/game-reviews/call-of-duty-black-ops-6-review-multiplayer-campaign-zombies-3808248"
+    "url": "https://www.nme.com/reviews/game-reviews/call-of-duty-black-ops-6-review-multiplayer-campaign-zombies-3808248",
+    "direct": true
    },
    {
     "outlet": "Daily Star",
     "score": 100,
     "quote": "This is an excellent first-person shooter with best-in-class multiplayer…",
-    "url": "https://www.dailystar.co.uk/tech/reviews/call-duty-black-ops-6-33994082"
+    "url": "https://www.dailystar.co.uk/tech/reviews/call-duty-black-ops-6-33994082",
+    "direct": true
    }
   ],
-  "platforms": "Xbox, PlayStation, PC"
+  "platforms": "Xbox, PlayStation, PC",
+  "mc": "https://www.metacritic.com/game/call-of-duty-black-ops-6/critic-reviews/"
  },
  {
   "genre": "shooter",
@@ -189,21 +201,25 @@ const GAMES = [
     "outlet": "GameSpot",
     "score": 80,
     "quote": "…when Siege works, there's nothing else like it.",
-    "url": "http://www.gamespot.com/reviews/rainbow-six-siege-review/1900-6416324/"
+    "url": "https://www.gamespot.com/reviews/rainbow-six-siege-review/1900-6416324/",
+    "direct": true
    },
    {
     "outlet": "Push Square",
     "score": 80,
     "quote": "…the impressive destructibility and intense close-quarters battles…",
-    "url": "http://www.pushsquare.com/reviews/ps4/tom_clancys_rainbow_six_siege"
+    "url": "https://www.pushsquare.com/reviews/ps4/tom_clancys_rainbow_six_siege",
+    "direct": true
    },
    {
     "outlet": "Cheat Code Central",
     "score": 86,
     "quote": "…the game truly shines when you’re working with a coherent team…",
-    "url": "http://cheatcc.com/ps4/rev/rainbowsixsiegereview.html"
+    "url": "https://www.metacritic.com/game/tom-clancys-rainbow-six-siege/critic-reviews/",
+    "direct": false
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/tom-clancys-rainbow-six-siege/critic-reviews/"
  },
  {
   "genre": "shooter",
@@ -230,21 +246,25 @@ const GAMES = [
     "outlet": "God is a Geek",
     "score": 95,
     "quote": "Overwatch 2 plays brilliantly.",
-    "url": "https://www.godisageek.com/reviews/overwatch-2-review/"
+    "url": "https://www.godisageek.com/reviews/overwatch-2-review/",
+    "direct": true
    },
    {
     "outlet": "Game Informer",
     "score": 90,
     "quote": "…through various clever tweaks, it’s a well-rounded evolution of the experience…",
-    "url": "https://www.gameinformer.com/review/overwatch-2/a-heroic-return"
+    "url": "https://www.metacritic.com/game/overwatch/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Windows Central",
     "score": 90,
     "quote": "…the foundational changes Blizzard's hero shooter needed in order to return to its former glory.",
-    "url": "https://www.windowscentral.com/gaming/overwatch-2"
+    "url": "https://www.windowscentral.com/gaming/overwatch-2",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/overwatch/critic-reviews/"
  },
  {
   "genre": "mmo",
@@ -270,22 +290,26 @@ const GAMES = [
     "outlet": "GamesRadar+",
     "score": 100,
     "quote": "Evolved beyond what anyone imagined, Destiny 2 realises the FPS-RPG dream…",
-    "url": "http://www.gamesradar.com/destiny-2-review/"
+    "url": "https://www.gamesradar.com/destiny-2-review/",
+    "direct": true
    },
    {
     "outlet": "Telegraph",
     "score": 100,
     "quote": "Destiny 2 is more accomplished, more rewarding and more fun than its predecessor…",
-    "url": "http://www.telegraph.co.uk/gaming/reviews/destiny-2-review-accomplished-rewarding-fun/"
+    "url": "https://www.telegraph.co.uk/gaming/reviews/destiny-2-review-accomplished-rewarding-fun/",
+    "direct": true
    },
    {
     "outlet": "Gaming Age",
     "score": 100,
     "quote": "…Destiny 2 takes everything you loved about the original and cranked it up to 11.",
-    "url": "http://www.gaming-age.com/2017/09/destiny-2-review-ps4-xbox-one-pc/"
+    "url": "https://www.metacritic.com/game/destiny-2/critic-reviews/",
+    "direct": false
    }
   ],
-  "platforms": "Xbox, PlayStation, PC"
+  "platforms": "Xbox, PlayStation, PC",
+  "mc": "https://www.metacritic.com/game/destiny-2/critic-reviews/"
  },
  {
   "genre": "mmo",
@@ -311,22 +335,26 @@ const GAMES = [
     "outlet": "Push Square",
     "score": 90,
     "quote": "Final Fantasy XIV Online: A Realm Reborn proves that Square Enix’s series is special…",
-    "url": "http://www.pushsquare.com/reviews/ps4/final_fantasy_xiv_online_a_realm_reborn"
+    "url": "https://www.pushsquare.com/reviews/ps4/final_fantasy_xiv_online_a_realm_reborn",
+    "direct": true
    },
    {
     "outlet": "Vandal",
     "score": 95,
     "quote": "Final Fantasy XIV: A Realm Reborn is an outstanding game…",
-    "url": "http://www.vandal.net/analisis/ps4/final-fantasy-xiv-a-realm-reborn/21416"
+    "url": "https://www.metacritic.com/game/final-fantasy-xiv-online-a-realm-reborn/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "LaPS4",
     "score": 95,
     "quote": "The best console mmorpg arrives to PS4 as the most successful version.",
-    "url": "http://www.laps3.com/analisis/408218-analisis_final_fantasy_xiv_realm_reborn_ps4.html"
+    "url": "https://www.metacritic.com/game/final-fantasy-xiv-online-a-realm-reborn/critic-reviews/",
+    "direct": false
    }
   ],
-  "platforms": "Xbox, PlayStation, PC"
+  "platforms": "Xbox, PlayStation, PC",
+  "mc": "https://www.metacritic.com/game/final-fantasy-xiv-online-a-realm-reborn/critic-reviews/"
  },
  {
   "genre": "mmo",
@@ -353,21 +381,25 @@ const GAMES = [
     "outlet": "TouchArcade",
     "score": 100,
     "quote": "Old School RuneScape is like a whole king-sized Las Vegas buffet.",
-    "url": "https://toucharcade.com/2018/10/30/old-school-runescape-review-this-is-the-real-deal/"
+    "url": "https://toucharcade.com/2018/10/30/old-school-runescape-review-this-is-the-real-deal/",
+    "direct": true
    },
    {
     "outlet": "Pocket Gamer UK",
     "score": 90,
     "quote": "One of the best MMOs comes to mobile…",
-    "url": "https://www.pocketgamer.com/articles/079202/old-school-runescape-mobile-review/"
+    "url": "https://www.pocketgamer.com/articles/079202/old-school-runescape-mobile-review/",
+    "direct": true
    },
    {
     "outlet": "Metro GameCentral",
     "score": 80,
     "quote": "…a game that is still in a class of its own.",
-    "url": "https://metro.co.uk/2018/11/07/best-new-mobile-games-on-ios-and-android-november-2018-round-up-8112262/"
+    "url": "https://metro.co.uk/2018/11/07/best-new-mobile-games-on-ios-and-android-november-2018-round-up-8112262/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/old-school-runescape/critic-reviews/"
  },
  {
   "genre": "mmo",
@@ -394,21 +426,25 @@ const GAMES = [
     "outlet": "GameSpy",
     "score": 100,
     "quote": "It takes the essence of the MMO experience…",
-    "url": "http://pc.gamespy.com/pc/world-of-warcraft/571585p1.html?fromint=1"
+    "url": "https://www.metacritic.com/game/world-of-warcraft/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "G4 TV",
     "score": 100,
     "quote": "This is the best example of what a massively multiplayer online game can offer…",
-    "url": "http://www.g4techtv.com/xplay/features/50757/World_of_WarCraft_Review.html"
+    "url": "https://www.metacritic.com/game/world-of-warcraft/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Detroit Free Press",
     "score": 100,
     "quote": "Addictive from the moment you begin…",
-    "url": "http://www.freep.com/entertainment/videogames/newman19e_20041119.htm"
+    "url": "https://www.metacritic.com/game/world-of-warcraft/critic-reviews/",
+    "direct": false
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/world-of-warcraft/critic-reviews/"
  },
  {
   "genre": "mmo",
@@ -434,22 +470,26 @@ const GAMES = [
     "outlet": "GamesBeat",
     "score": 90,
     "quote": "…what an Elder Scrolls massively multiplayer online game ought to be.",
-    "url": "http://venturebeat.com/2014/04/03/the-elder-scrolls-online-review/view-all/"
+    "url": "https://www.metacritic.com/game/the-elder-scrolls-online/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Hooked Gamers",
     "score": 90,
     "quote": "…something fresh in a familiar setting… you are in for a feast.",
-    "url": "http://www.hookedgamers.com/pc/the_elder_scrolls_online/review/article-1226.html"
+    "url": "https://www.metacritic.com/game/the-elder-scrolls-online/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Cheat Code Central",
     "score": 90,
     "quote": "…it genuinely feels like its single-player predecessors…",
-    "url": "http://cheatcc.com/pc/rev/theelderscrollsonlinereview.html"
+    "url": "https://www.metacritic.com/game/the-elder-scrolls-online/critic-reviews/",
+    "direct": false
    }
   ],
-  "platforms": "Xbox, PlayStation, PC"
+  "platforms": "Xbox, PlayStation, PC",
+  "mc": "https://www.metacritic.com/game/the-elder-scrolls-online/critic-reviews/"
  },
  {
   "genre": "fighting",
@@ -477,21 +517,25 @@ const GAMES = [
     "outlet": "God is a Geek",
     "score": 100,
     "quote": "Smash Bros. is back and has never been better.",
-    "url": "http://www.godisageek.com/reviews/super-smash-bros-ultimate-review/"
+    "url": "https://www.godisageek.com/reviews/super-smash-bros-ultimate-review/",
+    "direct": true
    },
    {
     "outlet": "Twinfinite",
     "score": 100,
     "quote": "Every aspect of the game feels fine-tuned and thought out…",
-    "url": "http://twinfinite.net/2018/12/super-smash-bros-ultimate-review"
+    "url": "https://twinfinite.net/2018/12/super-smash-bros-ultimate-review",
+    "direct": true
    },
    {
     "outlet": "Nintendo Life",
     "score": 100,
     "quote": "…every single fighter from the series is present (even Pichu)…",
-    "url": "http://www.nintendolife.com/reviews/nintendo-switch/super_smash_bros_ultimate"
+    "url": "https://www.nintendolife.com/reviews/nintendo-switch/super_smash_bros_ultimate",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/super-smash-bros-ultimate/critic-reviews/"
  },
  {
   "genre": "fighting",
@@ -518,21 +562,25 @@ const GAMES = [
     "outlet": "GamesRadar+",
     "score": 100,
     "quote": "The best Tekken to date…",
-    "url": "https://www.gamesradar.com/tekken-8-review/"
+    "url": "https://www.gamesradar.com/tekken-8-review/",
+    "direct": true
    },
    {
     "outlet": "VGC",
     "score": 100,
     "quote": "Tekken 8 is a sensational sequel.",
-    "url": "https://www.videogameschronicle.com/review/tekken-8/"
+    "url": "https://www.videogameschronicle.com/review/tekken-8/",
+    "direct": true
    },
    {
     "outlet": "Shacknews",
     "score": 100,
     "quote": "…this is a ridiculously fun game to learn.",
-    "url": "https://www.shacknews.com/article/138396/tekken-8-review-score"
+    "url": "https://www.shacknews.com/article/138396/tekken-8-review-score",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/tekken-8/critic-reviews/"
  },
  {
   "genre": "fighting",
@@ -559,21 +607,25 @@ const GAMES = [
     "outlet": "God is a Geek",
     "score": 100,
     "quote": "Street Fighter 6 is without question the best fighting game package I have ever played…",
-    "url": "https://www.godisageek.com/reviews/street-fighter-6-review/"
+    "url": "https://www.godisageek.com/reviews/street-fighter-6-review/",
+    "direct": true
    },
    {
     "outlet": "Twinfinite",
     "score": 100,
     "quote": "Street Fighter 6 is about as close as the series has been to ideal…",
-    "url": "https://twinfinite.net/reviews/street-fighter-6-review/"
+    "url": "https://twinfinite.net/reviews/street-fighter-6-review/",
+    "direct": true
    },
    {
     "outlet": "VGC",
     "score": 100,
     "quote": "…Capcom is putting its best foot forward.",
-    "url": "https://www.videogameschronicle.com/review/street-fighter-6/"
+    "url": "https://www.videogameschronicle.com/review/street-fighter-6/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/street-fighter-6/critic-reviews/"
  },
  {
   "genre": "fighting",
@@ -600,21 +652,25 @@ const GAMES = [
     "outlet": "New York Daily News",
     "score": 100,
     "quote": "One of the best fighting games we’ve seen in years.",
-    "url": "https://www.nydailynews.com/entertainment/ny-mortal-kombat-11-20190430-4k7z6cnyynehtp7kw36ga5mgem-story.html"
+    "url": "https://www.nydailynews.com/entertainment/ny-mortal-kombat-11-20190430-4k7z6cnyynehtp7kw36ga5mgem-story.html",
+    "direct": true
    },
    {
     "outlet": "CGMagazine",
     "score": 95,
     "quote": "…a stunning example of how much value and content developers can pack…",
-    "url": "https://www.cgmagonline.com/reviews/mortal-kombat-11-ps4-review/"
+    "url": "https://www.cgmagonline.com/reviews/mortal-kombat-11-ps4-review/",
+    "direct": true
    },
    {
     "outlet": "PlayStation Universe",
     "score": 95,
     "quote": "…the best the series has ever looked, sounded and most importantly, played.",
-    "url": "https://www.psu.com/reviews/mortal-kombat-11-review/"
+    "url": "https://www.psu.com/reviews/mortal-kombat-11-review/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/mortal-kombat-11/critic-reviews/"
  },
  {
   "genre": "fighting",
@@ -641,21 +697,25 @@ const GAMES = [
     "outlet": "Game Informer",
     "score": 93,
     "quote": "Dragon Ball FighterZ seamlessly blends accessibility and complexity…",
-    "url": "http://www.gameinformer.com/games/dragon_ball_fighterz/b/playstation4/archive/2018/01/26/dragon-ball-fighterz-review.aspx"
+    "url": "https://www.metacritic.com/game/dragon-ball-fighterz/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Push Square",
     "score": 90,
     "quote": "…Dragon Ball FighterZ is a masterful video game adaptation.",
-    "url": "http://www.pushsquare.com/reviews/ps4/dragon_ball_fighterz"
+    "url": "https://www.pushsquare.com/reviews/ps4/dragon_ball_fighterz",
+    "direct": true
    },
    {
     "outlet": "EGM",
     "score": 90,
     "quote": "…a modern approach through the means of fast-paced action.",
-    "url": "http://www.egmnow.com/articles/reviews/dragon-ball-fighterz-review"
+    "url": "https://www.metacritic.com/game/dragon-ball-fighterz/critic-reviews/",
+    "direct": false
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/dragon-ball-fighterz/critic-reviews/"
  },
  {
   "genre": "story",
@@ -681,22 +741,26 @@ const GAMES = [
     "outlet": "IGN",
     "score": 100,
     "quote": "Red Dead Redemption 2 is a game of rare quality…",
-    "url": "https://www.ign.com/articles/2018/10/24/red-dead-redemption-2-review"
+    "url": "https://www.ign.com/articles/2018/10/24/red-dead-redemption-2-review",
+    "direct": true
    },
    {
     "outlet": "EGM",
     "score": 100,
     "quote": "This is one of the most gorgeous, seamless, rootinest, tootinest games ever made…",
-    "url": "http://www.egmnow.com/articles/reviews/red-dead-redemption-2-review/"
+    "url": "https://www.metacritic.com/game/red-dead-redemption-2/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "DualShockers",
     "score": 100,
     "quote": "…Rockstar’s deepest, most immersive experience yet.",
-    "url": "http://www.dualshockers.com/red-dead-redemption-2-review-ps4-xb1"
+    "url": "https://www.metacritic.com/game/red-dead-redemption-2/critic-reviews/",
+    "direct": false
    }
   ],
-  "platforms": "Xbox, PlayStation, PC"
+  "platforms": "Xbox, PlayStation, PC",
+  "mc": "https://www.metacritic.com/game/red-dead-redemption-2/critic-reviews/"
  },
  {
   "genre": "story",
@@ -723,21 +787,25 @@ const GAMES = [
     "outlet": "IGN",
     "score": 100,
     "quote": "Its unrivaled presentation in particular sets the bar even higher…",
-    "url": "http://www.ign.com/articles/2013/06/05/the-last-of-us-review"
+    "url": "https://www.ign.com/articles/2013/06/05/the-last-of-us-review",
+    "direct": true
    },
    {
     "outlet": "Destructoid",
     "score": 100,
     "quote": "…Naughty Dog's new best creation is complete…",
-    "url": "http://www.destructoid.com/review-the-last-of-us-255287.phtml"
+    "url": "https://www.metacritic.com/game/the-last-of-us/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Giant Bomb",
     "score": 100,
     "quote": "The Last of Us is not simply Uncharted with zombies…",
-    "url": "http://www.giantbomb.com/reviews/the-last-of-us-review/1900-580/"
+    "url": "https://www.metacritic.com/game/the-last-of-us/critic-reviews/",
+    "direct": false
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/the-last-of-us/critic-reviews/"
  },
  {
   "genre": "story",
@@ -763,21 +831,25 @@ const GAMES = [
     "outlet": "IGN",
     "score": 100,
     "quote": "I expected great action from God of War, and it delivers that handily.",
-    "url": "http://www.ign.com/articles/2018/04/12/god-of-war-review"
+    "url": "https://www.ign.com/articles/2018/04/12/god-of-war-review",
+    "direct": true
    },
    {
     "outlet": "Push Square",
     "score": 100,
     "quote": "God of War is a special game.",
-    "url": "http://www.pushsquare.com/reviews/ps4/god_of_war"
+    "url": "https://www.pushsquare.com/reviews/ps4/god_of_war",
+    "direct": true
    },
    {
     "outlet": "God is a Geek",
     "score": 100,
     "quote": "One of the best games on PS4… A masterpiece.",
-    "url": "http://www.godisageek.com/reviews/god-of-war-review/"
+    "url": "https://www.godisageek.com/reviews/god-of-war-review/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/god-of-war/critic-reviews/"
  },
  {
   "genre": "story",
@@ -803,21 +875,25 @@ const GAMES = [
     "outlet": "Post Arcade (National Post)",
     "score": 95,
     "quote": "…perhaps his most fully formed and satisfying story yet…",
-    "url": "http://business.financialpost.com/technology/gaming/detroit-become-human-review-much-more-than-a-gussied-up-choose-your-own-a-i-adventure"
+    "url": "https://www.metacritic.com/game/detroit-become-human/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "PlaySense",
     "score": 95,
     "quote": "…it all comes together in one fantastic package.",
-    "url": "https://www.psx-sense.nl/318876/review-detroit-become-human/"
+    "url": "https://www.metacritic.com/game/detroit-become-human/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Areajugones",
     "score": 95,
     "quote": "Quantic Dream surpasses everything it has done before with Detroit: Become Human.",
-    "url": "https://areajugones.sport.es/detroit-become-human-2/analisis/"
+    "url": "https://www.metacritic.com/game/detroit-become-human/critic-reviews/",
+    "direct": false
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/detroit-become-human/critic-reviews/"
  },
  {
   "genre": "story",
@@ -844,21 +920,25 @@ const GAMES = [
     "outlet": "GameSpot",
     "score": 100,
     "quote": "…Uncharted 4 is something to aspire to.",
-    "url": "http://www.gamespot.com/reviews/uncharted-4-a-thiefs-end-review/1900-6416423/"
+    "url": "https://www.gamespot.com/reviews/uncharted-4-a-thiefs-end-review/1900-6416423/",
+    "direct": true
    },
    {
     "outlet": "Push Square",
     "score": 100,
     "quote": "A fitting end for one of PlayStation's most famous franchises…",
-    "url": "http://www.pushsquare.com/reviews/ps4/uncharted_4_a_thiefs_end"
+    "url": "https://www.pushsquare.com/reviews/ps4/uncharted_4_a_thiefs_end",
+    "direct": true
    },
    {
     "outlet": "God is a Geek",
     "score": 100,
     "quote": "…a new high bar has been set in Uncharted 4.",
-    "url": "http://www.godisageek.com/reviews/uncharted-4-a-thiefs-end-review/"
+    "url": "https://www.godisageek.com/reviews/uncharted-4-a-thiefs-end-review/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/uncharted-4-a-thiefs-end/critic-reviews/"
  },
  {
   "genre": "openworld",
@@ -885,22 +965,26 @@ const GAMES = [
     "outlet": "Destructoid",
     "score": 100,
     "quote": "As an experience, it's one of the most wondrous and open-ended games I've played…",
-    "url": "https://www.destructoid.com/reviews/review-elden-ring/"
+    "url": "https://www.metacritic.com/game/elden-ring/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "GamesBeat",
     "score": 100,
     "quote": "I'm joyfully exploring every inch of the land and delighting in my discoveries…",
-    "url": "https://venturebeat.com/2022/02/23/elden-ring-is-a-brilliant-monument-to-fromsoftwares-legacy/"
+    "url": "https://venturebeat.com/2022/02/23/elden-ring-is-a-brilliant-monument-to-fromsoftwares-legacy/",
+    "direct": true
    },
    {
     "outlet": "Cultured Vultures",
     "score": 100,
     "quote": "…Elden Ring is the ultimate dark fantasy odyssey.",
-    "url": "https://culturedvultures.com/elden-ring-ps5-review/"
+    "url": "https://culturedvultures.com/elden-ring-ps5-review/",
+    "direct": true
    }
   ],
-  "platforms": "Xbox, PlayStation, PC"
+  "platforms": "Xbox, PlayStation, PC",
+  "mc": "https://www.metacritic.com/game/elden-ring/critic-reviews/"
  },
  {
   "genre": "openworld",
@@ -927,22 +1011,26 @@ const GAMES = [
     "outlet": "Eurogamer",
     "score": 100,
     "quote": "Minecraft is a towering achievement in the very possibilities of gaming…",
-    "url": "http://www.eurogamer.net/articles/2011-11-18-minecraft-review"
+    "url": "https://www.eurogamer.net/articles/2011-11-18-minecraft-review",
+    "direct": true
    },
    {
     "outlet": "PC Gamer",
     "score": 96,
     "quote": "Intuitively interesting and contagiously fun, with an unparalleled scope for creativity…",
-    "url": "http://www.pcgamer.com/review/minecraft-review/"
+    "url": "https://www.pcgamer.com/review/minecraft-review/",
+    "direct": true
    },
    {
     "outlet": "Telegraph",
     "score": 100,
     "quote": "Minecraft is by far one of the most fascinating and progressive games ever made…",
-    "url": "http://www.telegraph.co.uk/technology/news/8955374/Minecraft-review.html"
+    "url": "https://www.metacritic.com/game/minecraft/critic-reviews/",
+    "direct": false
    }
   ],
-  "platforms": "Xbox, PlayStation, Switch, PC, mobile"
+  "platforms": "Xbox, PlayStation, Switch, PC, mobile",
+  "mc": "https://www.metacritic.com/game/minecraft/critic-reviews/"
  },
  {
   "genre": "openworld",
@@ -970,21 +1058,25 @@ const GAMES = [
     "outlet": "IGN",
     "score": 90,
     "quote": "…an absurdly expansive crafting system, a broad scope of monsters to battle…",
-    "url": "http://www.ign.com/articles/2013/04/04/terraria-360ps3-review"
+    "url": "https://www.ign.com/articles/2013/04/04/terraria-360ps3-review",
+    "direct": true
    },
    {
     "outlet": "Eurogamer",
     "score": 90,
     "quote": "…the basic rhythm of this astonishing piece of work remains the same.",
-    "url": "http://www.eurogamer.net/articles/2013-03-27-terraria-review"
+    "url": "https://www.eurogamer.net/articles/2013-03-27-terraria-review",
+    "direct": true
    },
    {
     "outlet": "Hardcore Gamer",
     "score": 90,
     "quote": "Terraria was utterly fantastic on PC, and has made a near-perfect jump to console.",
-    "url": "http://www.hardcoregamer.com/2013/04/09/review-terraria-xbox-360/"
+    "url": "https://www.hardcoregamer.com/2013/04/09/review-terraria-xbox-360/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/terraria/critic-reviews/"
  },
  {
   "genre": "openworld",
@@ -1011,21 +1103,25 @@ const GAMES = [
     "outlet": "IGN",
     "score": 100,
     "quote": "…Grand Theft Auto IV is one of the best games we've ever seen…",
-    "url": "http://xbox360.ign.com/articles/869/869381p1.html"
+    "url": "https://www.metacritic.com/game/grand-theft-auto-iv/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Eurogamer",
     "score": 100,
     "quote": "…everything you do in Liberty City would be good enough to drive its own game…",
-    "url": "http://www.eurogamer.net/article.php?article_id=134493"
+    "url": "https://www.metacritic.com/game/grand-theft-auto-iv/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Game Informer",
     "score": 100,
     "quote": "I now know how film critics felt after screening \"The Godfather.\"",
-    "url": "http://gameinformer.com/NR/exeres/630B1519-0D36-4DF4-B103-E2C92A152A98.htm"
+    "url": "https://www.metacritic.com/game/grand-theft-auto-iv/critic-reviews/",
+    "direct": false
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/grand-theft-auto-iv/critic-reviews/"
  },
  {
   "genre": "openworld",
@@ -1051,21 +1147,25 @@ const GAMES = [
     "outlet": "GameSpot",
     "score": 100,
     "quote": "Zelda: Tears of the Kingdom is a canvas for your own creativity…",
-    "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-tears-of-the-kingdom-review/1900-6418063/"
+    "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-tears-of-the-kingdom-review/1900-6418063/",
+    "direct": true
    },
    {
     "outlet": "Destructoid",
     "score": 100,
     "quote": "…had the ability to create my own path.",
-    "url": "https://www.destructoid.com/reviews/review-the-legend-of-zelda-tears-of-the-kingdom"
+    "url": "https://www.metacritic.com/game/the-legend-of-zelda-tears-of-the-kingdom/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "CGMagazine",
     "score": 100,
     "quote": "…easily the greatest open world game ever made…",
-    "url": "https://www.cgmagonline.com/review/game/legend-of-zelda-tears-of-the-kingdom/"
+    "url": "https://www.cgmagonline.com/review/game/legend-of-zelda-tears-of-the-kingdom/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/the-legend-of-zelda-tears-of-the-kingdom/critic-reviews/"
  },
  {
   "genre": "rpg",
@@ -1090,22 +1190,26 @@ const GAMES = [
     "outlet": "Eurogamer",
     "score": 100,
     "quote": "…Bethesda has created a very special game indeed…",
-    "url": "http://www.eurogamer.net/articles/2011-11-10-the-elder-scrolls-5-skyrim-review"
+    "url": "https://www.eurogamer.net/articles/2011-11-10-the-elder-scrolls-5-skyrim-review",
+    "direct": true
    },
    {
     "outlet": "Destructoid",
     "score": 100,
     "quote": "The Elder Scrolls V: Skyrim is every single reason to love a Western role-playing game…",
-    "url": "http://www.destructoid.com/review-the-elder-scrolls-v-skyrim-215507.phtml"
+    "url": "https://www.metacritic.com/game/the-elder-scrolls-v-skyrim/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Giant Bomb",
     "score": 100,
     "quote": "No other game I know of operates with this many moving parts…",
-    "url": "http://www.giantbomb.com/the-elder-scrolls-v-skyrim/61-33394/reviews/"
+    "url": "https://www.metacritic.com/game/the-elder-scrolls-v-skyrim/critic-reviews/",
+    "direct": false
    }
   ],
-  "platforms": "Xbox, PlayStation, Switch, PC"
+  "platforms": "Xbox, PlayStation, Switch, PC",
+  "mc": "https://www.metacritic.com/game/the-elder-scrolls-v-skyrim/critic-reviews/"
  },
  {
   "genre": "rpg",
@@ -1130,22 +1234,26 @@ const GAMES = [
     "outlet": "GameSpot",
     "score": 100,
     "quote": "One of the best role-playing games ever crafted, a titan among giants…",
-    "url": "http://www.gamespot.com/reviews/the-witcher-3-wild-hunt-review/1900-6416135/"
+    "url": "https://www.gamespot.com/reviews/the-witcher-3-wild-hunt-review/1900-6416135/",
+    "direct": true
    },
    {
     "outlet": "Push Square",
     "score": 100,
     "quote": "Its shockingly cohesive world is as beautiful as it is demanding…",
-    "url": "http://www.pushsquare.com/reviews/ps4/witcher_3_wild_hunt"
+    "url": "https://www.pushsquare.com/reviews/ps4/witcher_3_wild_hunt",
+    "direct": true
    },
    {
     "outlet": "Hardcore Gamer",
     "score": 100,
     "quote": "The Witcher 3: Wild Hunt is equal parts daunting, accessible, beautiful and hideous…",
-    "url": "http://www.hardcoregamer.com/2015/05/23/review-the-witcher-3-wild-hunt/150140/"
+    "url": "https://www.hardcoregamer.com/2015/05/23/review-the-witcher-3-wild-hunt/150140/",
+    "direct": true
    }
   ],
-  "platforms": "Xbox, PlayStation, Switch, PC"
+  "platforms": "Xbox, PlayStation, Switch, PC",
+  "mc": "https://www.metacritic.com/game/the-witcher-3-wild-hunt/critic-reviews/"
  },
  {
   "genre": "rpg",
@@ -1171,22 +1279,26 @@ const GAMES = [
     "outlet": "GamesRadar+",
     "score": 100,
     "quote": "Baldur's Gate 3 is the most successful and authentic take on D&D…",
-    "url": "https://www.gamesradar.com/baldurs-gate-3-review/"
+    "url": "https://www.gamesradar.com/baldurs-gate-3-review/",
+    "direct": true
    },
    {
     "outlet": "Destructoid",
     "score": 100,
     "quote": "Larian Studios has made something truly incredible…",
-    "url": "https://www.destructoid.com/reviews/review-baldurs-gate-3/"
+    "url": "https://www.metacritic.com/game/baldurs-gate-3/critic-reviews/",
+    "direct": false
    },
    {
     "outlet": "Attack of the Fanboy",
     "score": 100,
     "quote": "I absolutely love Baldur’s Gate 3; the more progress I make, the more hooked…",
-    "url": "https://attackofthefanboy.com/reviews/baldurs-gate-3-review/"
+    "url": "https://attackofthefanboy.com/reviews/baldurs-gate-3-review/",
+    "direct": true
    }
   ],
-  "platforms": "Xbox, PlayStation, PC"
+  "platforms": "Xbox, PlayStation, PC",
+  "mc": "https://www.metacritic.com/game/baldurs-gate-3/critic-reviews/"
  },
  {
   "genre": "rpg",
@@ -1212,21 +1324,25 @@ const GAMES = [
     "outlet": "IGN",
     "score": 95,
     "quote": "…an adventure I’ll definitely replay and revisit.",
-    "url": "http://www.ign.com/articles/2015/11/09/fallout-4-review"
+    "url": "https://www.ign.com/articles/2015/11/09/fallout-4-review",
+    "direct": true
    },
    {
     "outlet": "GamesRadar+",
     "score": 100,
     "quote": "A huge game that's anything you want it to be.",
-    "url": "http://www.gamesradar.com/fallout-4-review/"
+    "url": "https://www.gamesradar.com/fallout-4-review/",
+    "direct": true
    },
    {
     "outlet": "Telegraph",
     "score": 100,
     "quote": "…it will simultaneously meet your expectations and exceed them in others.",
-    "url": "http://www.telegraph.co.uk/gaming/what-to-play/fallout-4-review/"
+    "url": "https://www.telegraph.co.uk/gaming/what-to-play/fallout-4-review/",
+    "direct": true
    }
-  ]
+  ],
+  "mc": "https://www.metacritic.com/game/fallout-4/critic-reviews/"
  },
  {
   "genre": "rpg",
@@ -1251,21 +1367,25 @@ const GAMES = [
     "outlet": "Windows Central",
     "score": 100,
     "quote": "Cyberpunk 2077 is a celebration of the entire medium…",
-    "url": "https://www.windowscentral.com/cyberpunk-2077-review"
+    "url": "https://www.windowscentral.com/cyberpunk-2077-review",
+    "direct": true
    },
    {
     "outlet": "GamesRadar+",
     "score": 100,
     "quote": "What Cyberpunk 2077 lacks in campaign length, it makes up for with breadth and soul…",
-    "url": "https://www.gamesradar.com/cyberpunk-2077-review"
+    "url": "https://www.gamesradar.com/cyberpunk-2077-review",
+    "direct": true
    },
    {
     "outlet": "VGC",
     "score": 100,
     "quote": "An immersive and stunningly crafted RPG…",
-    "url": "https://www.videogameschronicle.com/reviews/cyberpunk-2077/"
+    "url": "https://www.videogameschronicle.com/reviews/cyberpunk-2077/",
+    "direct": true
    }
   ],
-  "platforms": "Xbox, PlayStation, PC"
+  "platforms": "Xbox, PlayStation, PC",
+  "mc": "https://www.metacritic.com/game/cyberpunk-2077/critic-reviews/"
  }
 ];
